@@ -3,3 +3,9 @@ https://medium.com/better-programming/what-i-didnt-know-about-the-rails-generate
 https://arsfutura.com/magazine/diy-create-your-own-rails-generator/
 
 https://guides.rubyonrails.org/generators.html
+
+https://medium.com/@TetraGravity/effective-custom-rails-generators-700f4675db19
+
+https://hackernoon.com/a-template-for-starting-new-projects-on-ruby-on-rails-t66c36iz
+
+https://jumpstartrails.com/docs
